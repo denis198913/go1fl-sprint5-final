@@ -18,7 +18,6 @@ type DaySteps struct {
 }
 
 func (ds *DaySteps) Parse(datastring string) error {
-
 	s := strings.Split(datastring, ",")
 
 	if len(s) != 2 {
@@ -55,7 +54,6 @@ func (ds *DaySteps) Parse(datastring string) error {
 }
 
 func (ds DaySteps) ActionInfo() (string, error) {
-
 	dist := spentenergy.Distance(ds.Steps, ds.Height)
 	calories, err := spentenergy.WalkingSpentCalories(ds.Steps, ds.Weight, ds.Height, ds.Duration)
 	if err != nil {

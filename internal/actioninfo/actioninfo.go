@@ -11,7 +11,6 @@ type DataParser interface {
 }
 
 func Info(dataset []string, dp DataParser) {
-
 	for _, val := range dataset {
 
 		err := dp.Parse(val)
